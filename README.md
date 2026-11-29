@@ -7,33 +7,42 @@ To develop a convolutional neural network (CNN) classification model for the giv
 The MNIST dataset consists of 70,000 grayscale images of handwritten digits (0-9), each of size 28×28 pixels. The task is to classify these images into their respective digit categories. CNNs are particularly well-suited for image classification tasks as they can automatically learn spatial hierarchies of features through convolutional layers, pooling layers, and fully connected layers.
 
 ## Neural Network Model
-<img width="973" height="351" alt="722037299-5c55675a-665f-4aa5-bec8-b25d70c79314" src="https://github.com/user-attachments/assets/a2cae5bf-c01c-443b-b02e-28c1e00b3327" />
+<img width="973" height="351" alt="E" src="https://github.com/user-attachments/assets/5c55675a-665f-4aa5-bec8-b25d70c79314" />
 
 
 ## DESIGN STEPS
-STEP 1:
+### STEP 1: 
 Import all the required libraries (PyTorch, TorchVision, NumPy, Matplotlib, etc.)
 
-STEP 2:
+### STEP 2: 
 Download and preprocess the MNIST dataset using transforms.
 
-STEP 3:
+
+### STEP 3: 
 Create a CNN model with convolution, pooling, and fully connected layers.
 
-STEP 4:
+
+### STEP 4: 
 Set the loss function and optimizer. Move the model to GPU if available.
 
-STEP 5:
+
+### STEP 5: 
 Train the model using the training dataset for multiple epochs.
 
-STEP 6:
+
+### STEP 6: 
 Evaluate the model using the test dataset and visualize the results (accuracy, confusion matrix, classification report, sample prediction).
 
 
 
 
 ## PROGRAM
-```
+
+### Name: BARATHRAJ N
+
+### Register Number: 212225043001
+
+```python
 import torch as t
 import torch.nn as nn
 import torch.optim as optim
@@ -85,8 +94,8 @@ model=CNNClassifier()
 if t.cuda.is_available():
   device=t.device("cuda")
   model.to(device)
-print("Name: SHUSHRUTH M")
-print("Reg.no: 212225243002")
+print("Name: BARATHRAJ N")
+print("Reg.no: 212225043001")
 summary(model,input_size=(1,28,28))
 criterion=nn.CrossEntropyLoss()
 optimizer=optim.Adam(model.parameters(),lr=0.001)
@@ -104,8 +113,8 @@ def train_model(model,train_loader,num_epochs):
       optimizer.step()
       running_loss+=loss.item()
     print(f"Epoch [{epoch+1}/{num_epochs}], Loss: {running_loss/len(train_loader):.4f}")
-print("Name: SHUSHRUTH M")
-print("Reg.no: 212225243002")
+print("Name: BARATHRAJ N")
+print("Reg.no: 212225043001")
 
 train_model(model,train_loader,num_epochs=10)
 
@@ -128,22 +137,22 @@ def test_model(model, test_loader):
       all_labels.extend(labels.cpu().numpy())
 
   accuracy = correct/total
-  print("Name: SHUSHRUTH M")
-  print("Reg.no: 212225243002")
+  print("Name: BARATHRAJ N")
+  print("Reg.no: 212225043001")
   print(f"Test Accuracy: {accuracy:.4f}")
 
   cm = confusion_matrix(all_labels, all_preds)
   plt.figure(figsize=(8, 6))
-  print("Name: SHUSHRUTH M")
-  print("Reg.no: 212225243002")
+  print("Name: BARATHRAJ N")
+  print("Reg.no: 212225043001")
   sns.heatmap(cm, annot=True, fmt="d", cmap="Blues", xticklabels=test_dataset.classes, yticklabels=test_dataset.classes)
   plt.xlabel("Predicted")
   plt.ylabel("Actual")
   plt.title("Confusion Matrix")
   plt.show()
 
-  print("Name: SHUSHRUTH ")
-  print("Reg.no: 212225243002")
+  print("Name: BARATHRAJ N")
+  print("Reg.no: 212225043001")
   print("Classification Report:")
   print(classification_report(all_labels, all_preds, target_names=[str(i) for i in range(10)]))
 test_model(model, test_loader)
@@ -158,8 +167,8 @@ def predict_image(model,image_index,dataset):
     output=model(image.unsqueeze(0))
     _,predicted=t.max(output,1)
   class_names=[str(i) for i in range(10)]
-  print("Name: SHUSHRUTH M")
-  print("Reg.no: 212225243002")
+  print("Name: BARATHRAJ N")
+  print("Reg.no: 212225043001")
   plt.imshow(image.cpu().squeeze(0),cmap='gray')
   plt.title(f"Actual: {class_names[label]}\nPredicted: {class_names[predicted.item()]}")
   plt.axis("off")
@@ -167,40 +176,31 @@ def predict_image(model,image_index,dataset):
   print(f"Actual: {class_names[label]}\nPredicted: {class_names[predicted.item()]}")
 predict_image(model,image_index=80,dataset=test_dataset)
 ```
-```
-
-### Name: BARATHRAJ N
-
-### Register Number: 212225043001
-
-
-```
 
 ### OUTPUT
 
-<img width="1424" height="1104" alt="4051a202-8a49-4f49-a7c6-f42a8db311a0" src="https://github.com/user-attachments/assets/62756965-4085-49f7-8f6b-c4cdde0c7842" />
+<img width="1051" height="735" alt="image" src="https://github.com/user-attachments/assets/42662489-c060-4775-a2dc-66e09493af71" />
+
 
 ## Training Loss per Epoch
-<img width="814" height="1931" alt="34179726-bba4-47bc-9664-0a0b13542984" src="https://github.com/user-attachments/assets/82dc6775-9d83-4355-b337-938e6a315bf6" />
-
-
-
+<img width="731" height="741" alt="image" src="https://github.com/user-attachments/assets/5115ce14-b29e-4919-8a0f-1640e9f940a7" />
 
 
 ## Confusion Matrix
 
-<img width="1030" height="746" alt="Screenshot 2026-11-28 173832" src="https://github.com/user-attachments/assets/90d006b1-56b9-4c2d-8329-12440102b51b" />
-
+<img width="901" height="648" alt="image" src="https://github.com/user-attachments/assets/8ac635d6-00b3-4f05-8124-d27b219627d7" />
 
 
 ## Classification Report
-<img width="1424" height="1104" alt="4051a202-8a49-4f49-a7c6-f42a8db311a0" src="https://github.com/user-attachments/assets/de67024e-80b2-4e59-b65f-2b5f6224925e" />
 
-
+<img width="675" height="732" alt="image" src="https://github.com/user-attachments/assets/b8c81ed0-7734-46f5-bee8-c38e533c37f4" />
+assets/7db671dd-1273-4f70-a070-8dd63211fc16" />
 
 
 ### New Sample Data Prediction
-<img width="602" height="697" alt="Screenshot 2026-11-28 173912" src="https://github.com/user-attachments/assets/b2c58a32-003e-4ac9-ad07-b5c91594ab1d" />
+<img width="572" height="742" alt="image" src="https://github.com/user-attachments/assets/5124df0b-5993-4270-b522-4f08640306ea" />
+
+
 
 
 ## RESULT
