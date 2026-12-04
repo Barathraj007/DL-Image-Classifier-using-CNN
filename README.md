@@ -190,18 +190,21 @@ predict_image(model,image_index=80,dataset=test_dataset)
 
 
 ## Training Loss per Epoch
+<img width="338" height="623" alt="Screenshot 2026-12-04 082020" src="https://github.com/user-attachments/assets/691e4240-164a-47a6-8ca4-727bbbe25420" />
 
-Include the Training Loss per epoch
+
 
 ## Confusion Matrix
+<img width="614" height="549" alt="image" src="https://github.com/user-attachments/assets/91a5bcde-ff1f-4948-918e-ed5a0b841c90" />
 
-Include confusion matrix here
 
 ## Classification Report
-Include classification report here
+<img width="485" height="277" alt="image" src="https://github.com/user-attachments/assets/4fab70d9-71fb-4091-91d0-cdcf6ae46ca7" />
+
 
 ### New Sample Data Prediction
-Include your sample input and output here
+<img width="420" height="440" alt="image" src="https://github.com/user-attachments/assets/fd45663a-8717-4414-be9c-04a060d5b456" />
+
 
 ## RESULT
-Include your result here
+Thus the CNN model was trained and tested successfully on the MNIST dataset.
