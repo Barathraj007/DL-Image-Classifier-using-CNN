@@ -198,7 +198,7 @@ assets/7db671dd-1273-4f70-a070-8dd63211fc16" />
 
 
 ### New Sample Data Prediction
-<img width="572" height="742" alt="image" src="https://github.com/user-attachments/assets/5124df0b-5993-4270-b522-4f08640306ea" />
+<img width="691" height="720" alt="image" src="https://github.com/user-attachments/assets/9221defa-3dd6-465a-9904-6eed557a19ff" />
 
 
 
