@@ -203,7 +203,8 @@ predict_image(model,image_index=80,dataset=test_dataset)
 
 
 ### New Sample Data Prediction
-<img width="420" height="440" alt="image" src="https://github.com/user-attachments/assets/fd45663a-8717-4414-be9c-04a060d5b456" />
+<img width="691" height="720" alt="image" src="https://github.com/user-attachments/assets/944ab395-8285-481c-a5b8-1fb7d9ec630e" />
+
 
 
 ## RESULT
